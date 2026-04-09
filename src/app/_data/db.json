@@ -1,0 +1,42 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@gmail.com",
+      "userId": "1"
+    },
+    {
+      "name": "Jane Doe",
+      "email": "jane@gmail.com",
+      "userId": 1,
+      "id": 2
+    },
+    {
+      "name": "Leo Jones",
+      "email": "leo@gmail.com",
+      "userId": 1,
+      "id": 3
+    },
+    {
+      "name": "Noah Johnson",
+      "email": "noah@gmail.com",
+      "userId": 1,
+      "id": 4
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "User1 Demo",
+      "email": "user1@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": 2,
+      "name": "User2 Demo",
+      "email": "user2@gmail.com",
+      "password": "12345678"
+    }
+  ]
+}
